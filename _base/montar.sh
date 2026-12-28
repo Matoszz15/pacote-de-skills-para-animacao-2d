@@ -7,6 +7,11 @@ for s in "$RAIZ"/skills/*/; do
   mkdir -p "$s/references"; cp "$RAIZ/_base/protocolo.md" "$s/references/protocolo.md"
 done
 cp "$RAIZ/_base/validar_projeto.py" "$RAIZ/skills/anime-09-continuidade/scripts/"
+# .claude/skills é a cópia que o Claude Code carrega ao abrir este repositório
+mkdir -p "$RAIZ/.claude/skills"
+for s in "$RAIZ"/skills/*/; do
+  n="$(basename "$s")"; rm -rf "$RAIZ/.claude/skills/$n"; cp -r "$s" "$RAIZ/.claude/skills/$n"
+done
 rm -rf "$RAIZ/pacotes"; mkdir -p "$RAIZ/pacotes"
 cd "$RAIZ/skills"
 for s in */; do

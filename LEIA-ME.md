@@ -19,7 +19,9 @@ Os pacotes não ficam no repositório. Se a pasta `pacotes/` não existir, gere-
 
 **No aplicativo ou site do Claude:** envie os arquivos `.skill` da pasta `pacotes/`, um por vez, na área de Skills das configurações, e deixe cada um ativado. Um `.skill` é um arquivo ZIP comum; se o envio só aceitar `.zip`, troque a extensão. O script de continuidade precisa do recurso de execução de código ligado; sem ele, a Skill 09 faz a conferência manual.
 
-**No Claude Code:** copie as pastas de `skills/` para `~/.claude/skills/` (todos os projetos) ou `.claude/skills/` (um projeto).
+**No Claude Code, com este repositório:** nada a instalar. As Skills já estão em `.claude/skills/` e carregam em sessões novas abertas nele.
+
+**No Claude Code, em outros projetos:** copie as pastas de `skills/` para `~/.claude/skills/` (todos os projetos) ou `.claude/skills/` (um projeto).
 
 Cada Skill funciona sozinha. Para manter a consistência do sistema, instale as dez.
 
@@ -36,4 +38,4 @@ As Skills são instruções, modelos e um validador. Elas não desenham, animam,
 
 ## Pastas
 
-`pacotes/` para instalar · `skills/` fontes · `teste/` cena simulada, relatório e testes · `_base/` protocolo comum e montagem. Para mudar o protocolo ou o validador, edite em `_base/` e rode `_base/montar.sh`, para que as dez continuem iguais.
+`pacotes/` para instalar · `skills/` fontes · `.claude/skills/` cópia ativa, gerada pela montagem (não edite) · `teste/` cena simulada, relatório e testes · `_base/` protocolo comum e montagem. Para mudar o protocolo ou o validador, edite em `_base/` e rode `_base/montar.sh`, para que as dez continuem iguais.
