@@ -1,0 +1,1411 @@
+{
+ "id": "EP01_C04",
+ "titulo": "Cinco",
+ "versao": 2,
+ "linha_temporal": "presente",
+ "duracao_alvo_s": 70,
+ "local": "LOC-ATELIE",
+ "luz": "L2",
+ "hora": "17h10",
+ "dramaturgia": {
+  "objetivo": "Dora quer terminar a foto sozinha para provar que é restauradora",
+  "conflito": "A limpeza revela alguém que a avó diz não existir",
+  "virada": "Celeste pousa a xícara de propósito sobre o rosto",
+  "valor_entrada": "confiança",
+  "valor_saida": "suspeita"
+ },
+ "estado_inicial": {
+  "PER-DORA": {
+   "figurino": "F1",
+   "mao_dir": "OBJ-COTONETE",
+   "mao_esq": null,
+   "marcas": "tinta seca nas unhas da mão direita"
+  },
+  "PER-CELESTE": {
+   "figurino": "F1",
+   "mao_dir": "OBJ-XICARA",
+   "mao_esq": null,
+   "lugar": "cozinha"
+  },
+  "OBJ-FOTO": {
+   "lugar": "mesa",
+   "condicao": "mancha azul de cortina à direita do grupo"
+  },
+  "OBJ-COTONETE": {
+   "condicao": "limpo",
+   "lugar": "mão de Dora"
+  },
+  "OBJ-COPO": {
+   "condicao": "água turva",
+   "lugar": "mesa"
+  },
+  "OBJ-XICARA": {
+   "condicao": "cheia",
+   "lugar": "mão de Celeste"
+  },
+  "OBJ-POTE": {
+   "lugar": "prateleira",
+   "condicao": "borda úmida"
+  }
+ },
+ "planos": [
+  {
+   "id": "P01",
+   "duracao_s": 4,
+   "quadro": {
+    "enquadramento": "detalhe",
+    "angulo": "de cima",
+    "lente": "longa, sem perspectiva",
+    "movimento": "fixa",
+    "composicao": "Foto inteira dentro do círculo da lupa; cinco pessoas à esquerda, cortina azul pintada à direita",
+    "direcao_tela": {
+     "PER-DORA": "D"
+    }
+   },
+   "personagens": [
+    "PER-DORA"
+   ],
+   "acao": "O cotonete entra no círculo de luz e gira devagar sobre a cortina azul. Cinco pessoas sérias olham para nós.",
+   "atuacao": [
+    {
+     "quem": "PER-DORA",
+     "expressao_de": "CONCENTRADA",
+     "expressao_para": "CONCENTRADA",
+     "gatilho": "rotina do ofício",
+     "corpo": "Só a mão direita: o pulso não apoia na foto, o mindinho serve de pé",
+     "olhar": "na foto, fora de quadro"
+    }
+   ],
+   "dialogo": [],
+   "animacao": [
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 0,
+     "fim_q": 96,
+     "cadencia": 3,
+     "descricao": "Círculos pequenos, um a cada 24 quadros, pressão constante; pausa de 6 quadros entre eles",
+     "mao": "dir",
+     "objeto": "OBJ-COTONETE"
+    },
+    {
+     "quem": "FUNDO",
+     "inicio_q": 0,
+     "fim_q": 96,
+     "cadencia": 4,
+     "descricao": "Poeira cruza o círculo de luz da esquerda para a direita"
+    }
+   ],
+   "arte": {
+    "luz": "Lâmpada branca da lupa recorta um círculo; fora dele, sombra quente",
+    "cor": "Foto em sépia; azul da tinta é a única cor fria",
+    "fundo": "Mesa de madeira com marcas antigas de pote",
+    "efeitos": "Leve distorção na borda da lente"
+   },
+   "som": {
+    "ambiente": "Zumbido fino da lâmpada; pardais longe",
+    "foley": [
+     {
+      "t": 0.5,
+      "som": "Algodão úmido em papel fotográfico, roçar curto, muito próximo"
+     }
+    ],
+    "musica": "SILENCIO",
+    "observacao": "Ponto de escuta: Dora"
+   },
+   "misterio": [],
+   "mudancas_estado": [],
+   "transicao": "corte seco"
+  },
+  {
+   "id": "P02",
+   "duracao_s": 5,
+   "quadro": {
+    "enquadramento": "médio",
+    "angulo": "altura dos olhos",
+    "lente": "normal",
+    "movimento": "fixa",
+    "composicao": "Dora no terço esquerdo, curvada; a porta escura da cozinha ocupa a direita vazia",
+    "direcao_tela": {
+     "PER-DORA": "D"
+    }
+   },
+   "personagens": [
+    "PER-DORA"
+   ],
+   "acao": "Dora trabalha com a língua no canto da boca. Molha o cotonete no copo de água turva sem olhar.",
+   "atuacao": [
+    {
+     "quem": "PER-DORA",
+     "expressao_de": "CONCENTRADA",
+     "expressao_para": "CONCENTRADA",
+     "gatilho": "memória muscular",
+     "corpo": "Ombros altos; o pé esquerdo descalço apoiado sobre o direito",
+     "olhar": "na foto; o copo ela acha pelo tato"
+    }
+   ],
+   "dialogo": [],
+   "animacao": [
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 0,
+     "fim_q": 30,
+     "cadencia": 0,
+     "descricao": "Curvada, só a respiração nas costas"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 30,
+     "fim_q": 78,
+     "cadencia": 2,
+     "descricao": "Braço direito vai ao copo em arco baixo, bate duas vezes na borda, volta; cabeça não acompanha",
+     "mao": "dir",
+     "objeto": "OBJ-COTONETE"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 78,
+     "fim_q": 120,
+     "cadencia": 3,
+     "descricao": "Retoma os círculos; mecha solta balança com atraso de 4 quadros"
+    },
+    {
+     "quem": "FUNDO",
+     "inicio_q": 30,
+     "fim_q": 60,
+     "cadencia": 3,
+     "descricao": "Anel se abre na água do copo"
+    }
+   ],
+   "arte": {
+    "luz": "Última faixa de sol pela janela contorna as costas dela; rosto aceso de baixo pela lupa",
+    "cor": "Laranja e madeira; vermelho-telha da fita como acento",
+    "fundo": "Porta da cozinha em sombra; calendário com um dia circulado a lápis",
+    "efeitos": "Poeira no raio de sol"
+   },
+   "som": {
+    "ambiente": "Zumbido; rádio da vizinha, inaudível como palavra",
+    "foley": [
+     {
+      "t": 1.6,
+      "som": "Cotonete na água"
+     },
+     {
+      "t": 2.2,
+      "som": "Duas batidas de haste no vidro"
+     }
+    ],
+    "musica": "SILENCIO",
+    "observacao": "O vazio da porta é onde Celeste vai aparecer"
+   },
+   "misterio": [
+    {
+     "id": "PISTA-05",
+     "acao": "plantar"
+    }
+   ],
+   "mudancas_estado": [],
+   "transicao": "corte seco"
+  },
+  {
+   "id": "P03",
+   "duracao_s": 3,
+   "quadro": {
+    "enquadramento": "detalhe",
+    "angulo": "levemente alto",
+    "lente": "longa",
+    "movimento": "fixa",
+    "composicao": "Ponta do cotonete no centro; atrás, fora de foco, o copo",
+    "direcao_tela": {
+     "PER-DORA": "D"
+    }
+   },
+   "personagens": [
+    "PER-DORA"
+   ],
+   "acao": "Ela ergue o cotonete contra a luz. Azul vivo, molhado, fácil demais.",
+   "atuacao": [
+    {
+     "quem": "PER-DORA",
+     "expressao_de": "CONCENTRADA",
+     "expressao_para": "INTRIGADA",
+     "gatilho": "a cor saiu na primeira passada",
+     "corpo": "Dedos giram a haste um quarto de volta e param",
+     "olhar": "no algodão, fora de quadro"
+    }
+   ],
+   "dialogo": [],
+   "animacao": [
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 0,
+     "fim_q": 20,
+     "cadencia": 2,
+     "descricao": "Mão sobe e desacelera nos últimos 8 quadros",
+     "mao": "dir",
+     "objeto": "OBJ-COTONETE"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 20,
+     "fim_q": 44,
+     "cadencia": 3,
+     "descricao": "Gira a haste entre polegar e indicador"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 44,
+     "fim_q": 72,
+     "cadencia": 0,
+     "descricao": "Para; uma gota azul engorda na ponta e não cai"
+    }
+   ],
+   "arte": {
+    "luz": "Contraluz da janela atravessa o algodão",
+    "cor": "Azul-cobalto aceso contra laranja",
+    "fundo": "Copo de água, desfocado",
+    "efeitos": "Brilho úmido na ponta"
+   },
+   "som": {
+    "ambiente": "Zumbido",
+    "foley": [
+     {
+      "t": 0.9,
+      "som": "Haste de papel girando nos dedos, mínimo"
+     }
+    ],
+    "musica": "SILENCIO",
+    "observacao": "Nenhum acento sonoro na tinta: é pista"
+   },
+   "misterio": [
+    {
+     "id": "PISTA-01",
+     "acao": "plantar"
+    }
+   ],
+   "mudancas_estado": [
+    {
+     "alvo": "OBJ-COTONETE",
+     "campo": "condicao",
+     "de": "limpo",
+     "para": "azul",
+     "motivo": "absorveu a tinta"
+    }
+   ],
+   "transicao": "corte seco"
+  },
+  {
+   "id": "P04",
+   "duracao_s": 6,
+   "quadro": {
+    "enquadramento": "primeiro plano",
+    "angulo": "baixo, vindo da mesa",
+    "lente": "normal",
+    "movimento": "fixa",
+    "composicao": "Rosto de Dora através da lente da lupa, um olho maior que o outro",
+    "direcao_tela": {
+     "PER-DORA": "C"
+    }
+   },
+   "personagens": [
+    "PER-DORA"
+   ],
+   "acao": "Dora conta as pessoas da foto com a haste do cotonete. Depois do cinco, a haste continua e para.",
+   "atuacao": [
+    {
+     "quem": "PER-DORA",
+     "expressao_de": "INTRIGADA",
+     "expressao_para": "INTRIGADA",
+     "gatilho": "a legenda no verso diz cinco",
+     "corpo": "Boca mal se move; a cabeça acompanha cada número com um toque",
+     "olhar": "pessoa por pessoa, da esquerda para a direita"
+    },
+    {
+     "quem": "PER-DORA",
+     "expressao_de": "INTRIGADA",
+     "expressao_para": "GOLPE_SECO",
+     "gatilho": "há mais um",
+     "corpo": "Respiração some; só a pupila anda mais um passo",
+     "olhar": "na área azul"
+    }
+   ],
+   "dialogo": [
+    {
+     "quem": "PER-DORA",
+     "fala": "Três, quatro, cinco…",
+     "inicio_s": 0.6,
+     "fim_s": 2.8,
+     "intencao": "conferir a própria conta",
+     "subtexto": "isso não fecha",
+     "voz": "sussurro sem ar, um número por toque; não conclui"
+    }
+   ],
+   "animacao": [
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 0,
+     "fim_q": 68,
+     "cadencia": 3,
+     "descricao": "Olhos avançam em passos de 20 quadros, com chegada seca em cada pessoa; boca em 3 formatos"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 68,
+     "fim_q": 84,
+     "cadencia": 2,
+     "descricao": "Pupila desliza mais um passo"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 84,
+     "fim_q": 144,
+     "cadencia": 0,
+     "descricao": "Parada total; só o reflexo da lâmpada oscila no olho"
+    }
+   ],
+   "arte": {
+    "luz": "Lâmpada da lupa de baixo, círculo refletido nos olhos",
+    "cor": "Pele marrom quente, luz branca",
+    "fundo": "Teto escuro",
+    "efeitos": "Aberração leve na lente"
+   },
+   "som": {
+    "ambiente": "Zumbido, mais perto",
+    "foley": [
+     {
+      "t": 3.6,
+      "som": "Ar preso no nariz"
+     }
+    ],
+    "musica": "SILENCIO",
+    "observacao": "Zumbido cai pela metade em 3,6 s: ouvimos com ela"
+   },
+   "misterio": [],
+   "mudancas_estado": [],
+   "transicao": "corte seco"
+  },
+  {
+   "id": "P05",
+   "duracao_s": 4,
+   "quadro": {
+    "enquadramento": "detalhe",
+    "angulo": "de cima",
+    "lente": "longa",
+    "movimento": "aproximação digital de 100% a 108%, desacelerando",
+    "composicao": "Borda da cortina azul no centro do círculo; à esquerda, o ombro da quinta pessoa",
+    "direcao_tela": {}
+   },
+   "personagens": [],
+   "acao": "Onde a tinta saiu, aparece uma orelha. E um pedaço de ombro encostado no quinto.",
+   "atuacao": [],
+   "dialogo": [],
+   "animacao": [
+    {
+     "quem": "OBJ-FOTO",
+     "inicio_q": 0,
+     "fim_q": 60,
+     "cadencia": 0,
+     "descricao": "Foto imóvel; a água seca e a imagem ganha contraste"
+    },
+    {
+     "quem": "OBJ-FOTO",
+     "inicio_q": 60,
+     "fim_q": 96,
+     "cadencia": 4,
+     "descricao": "Última película azul escorre e descobre o ombro"
+    },
+    {
+     "quem": "CAMERA",
+     "inicio_q": 0,
+     "fim_q": 96,
+     "cadencia": 1,
+     "descricao": "Aproximação linear com freio nos últimos 24 quadros"
+    }
+   ],
+   "arte": {
+    "luz": "Branco da lupa, frontal",
+    "cor": "Sépia sob azul diluído",
+    "fundo": "Papel fotográfico craquelado",
+    "efeitos": "Filme de água evaporando da borda para dentro"
+   },
+   "som": {
+    "ambiente": "Zumbido quase nada",
+    "foley": [],
+    "musica": "SILENCIO",
+    "observacao": "Só a lâmpada"
+   },
+   "misterio": [],
+   "mudancas_estado": [
+    {
+     "alvo": "OBJ-FOTO",
+     "campo": "condicao",
+     "de": "mancha azul de cortina à direita do grupo",
+     "para": "orelha e ombro da sexta pessoa expostos",
+     "motivo": "limpeza de Dora"
+    }
+   ],
+   "transicao": "corte seco"
+  },
+  {
+   "id": "P06",
+   "duracao_s": 6,
+   "quadro": {
+    "enquadramento": "conjunto",
+    "angulo": "altura dos olhos",
+    "lente": "aberta",
+    "movimento": "fixa",
+    "composicao": "Dora à esquerda na luz; Celeste surge na porta à direita; prateleira de potes no alto entre as duas, um pote azul com a borda brilhando",
+    "direcao_tela": {
+     "PER-DORA": "D",
+     "PER-CELESTE": "E"
+    }
+   },
+   "personagens": [
+    "PER-DORA",
+    "PER-CELESTE"
+   ],
+   "acao": "Celeste entra com a xícara. Dora larga o cotonete dentro do copo. A água começa a ficar azul, e ela não vê.",
+   "atuacao": [
+    {
+     "quem": "PER-DORA",
+     "expressao_de": "GOLPE_SECO",
+     "expressao_para": "CALCULO",
+     "gatilho": "passos na cozinha",
+     "corpo": "Ombro direito desce primeiro e esconde a mão",
+     "olhar": "na foto, depois na avó"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "expressao_de": "ZOMBETEIRA",
+     "expressao_para": "ZOMBETEIRA",
+     "gatilho": "entra em cena como sempre",
+     "corpo": "Quadril abre a porta, xícara na frente do corpo",
+     "olhar": "na neta"
+    }
+   ],
+   "dialogo": [
+    {
+     "quem": "PER-CELESTE",
+     "fala": "Café. Sem açúcar, que tu não merece.",
+     "inicio_s": 1.8,
+     "fim_s": 4.4,
+     "intencao": "ganhar a sala com graça",
+     "subtexto": "gosto de ti aqui",
+     "voz": "rouca, cantada; sobe em 'açúcar', despenca em 'merece'"
+    }
+   ],
+   "animacao": [
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 0,
+     "fim_q": 60,
+     "cadencia": 2,
+     "descricao": "Três passos curtos de 18 quadros, peso nos calcanhares; café balança e atrasa 4 quadros"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 60,
+     "fim_q": 144,
+     "cadencia": 3,
+     "descricao": "Para; xale acomoda; boca em 4 formatos"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 0,
+     "fim_q": 16,
+     "cadencia": 0,
+     "descricao": "Imóvel"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 16,
+     "fim_q": 34,
+     "cadencia": 2,
+     "descricao": "Mão direita solta o cotonete no copo; o ombro disfarça",
+     "mao": "dir",
+     "objeto": "OBJ-COTONETE"
+    },
+    {
+     "quem": "OBJ-COPO",
+     "inicio_q": 40,
+     "fim_q": 144,
+     "cadencia": 4,
+     "descricao": "Um fio azul desce do algodão e se abre em nuvem"
+    },
+    {
+     "quem": "FUNDO",
+     "inicio_q": 10,
+     "fim_q": 60,
+     "cadencia": 3,
+     "descricao": "Água do copo treme a cada passo"
+    }
+   ],
+   "arte": {
+    "luz": "Contraluz em Celeste, Dora no círculo da lupa",
+    "cor": "Mostarda do xale entra na cena",
+    "fundo": "Prateleira por ordem de cor; pote azul úmido",
+    "efeitos": "Poeira se abre com a passagem dela"
+   },
+   "som": {
+    "ambiente": "Zumbido; cozinha por trás da porta",
+    "foley": [
+     {
+      "t": 0.4,
+      "som": "Dobradiça, curta"
+     },
+     {
+      "t": 0.8,
+      "som": "Chinelo de couro, três passos arrastados"
+     },
+     {
+      "t": 2.4,
+      "som": "Colher na xícara, tilintar leve"
+     },
+     {
+      "t": 1.0,
+      "som": "Haste de papel toca o fundo do copo"
+     }
+    ],
+    "musica": "SILENCIO",
+    "observacao": "O zumbido volta ao nível normal na dobradiça"
+   },
+   "misterio": [
+    {
+     "id": "PISTA-03",
+     "acao": "plantar"
+    }
+   ],
+   "mudancas_estado": [
+    {
+     "alvo": "PER-CELESTE",
+     "campo": "lugar",
+     "de": "cozinha",
+     "para": "ateliê",
+     "motivo": "entrou pela porta"
+    },
+    {
+     "alvo": "PER-DORA",
+     "campo": "mao_dir",
+     "de": "OBJ-COTONETE",
+     "para": null,
+     "motivo": "escondeu o cotonete"
+    },
+    {
+     "alvo": "OBJ-COTONETE",
+     "campo": "lugar",
+     "de": "mão de Dora",
+     "para": "dentro do copo",
+     "motivo": "largado às pressas"
+    },
+    {
+     "alvo": "OBJ-COPO",
+     "campo": "condicao",
+     "de": "água turva",
+     "para": "água azul",
+     "motivo": "tinta do cotonete"
+    }
+   ],
+   "transicao": "corte seco"
+  },
+  {
+   "id": "P07",
+   "duracao_s": 8,
+   "quadro": {
+    "enquadramento": "médio",
+    "angulo": "altura dos olhos",
+    "lente": "normal",
+    "movimento": "fixa",
+    "composicao": "Dora de frente para a avó; ombro de Celeste em primeiro plano à direita, desfocado",
+    "direcao_tela": {
+     "PER-DORA": "D",
+     "PER-CELESTE": "E"
+    }
+   },
+   "personagens": [
+    "PER-DORA",
+    "PER-CELESTE"
+   ],
+   "acao": "Dora fala como quem pergunta as horas. Celeste responde sem se aproximar.",
+   "atuacao": [
+    {
+     "quem": "PER-DORA",
+     "expressao_de": "CALCULO",
+     "expressao_para": "CALCULO",
+     "gatilho": "precisa saber sem mostrar",
+     "corpo": "Limpa a unha no avental, gesto que ela nunca faz",
+     "olhar": "na xícara, não no rosto"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "expressao_de": "ZOMBETEIRA",
+     "expressao_para": "ZOMBETEIRA",
+     "gatilho": "pergunta segura",
+     "corpo": "Só o ombro e o coque: balança com a risada",
+     "olhar": "na neta"
+    }
+   ],
+   "dialogo": [
+    {
+     "quem": "PER-DORA",
+     "fala": "Quem foi que bateu essa aqui?",
+     "inicio_s": 0.6,
+     "fim_s": 2.6,
+     "intencao": "abrir a conversa por fora",
+     "subtexto": "quem é ele?",
+     "voz": "leve demais, meio tom acima do normal"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "fala": "Teu avô. Cortou o pé de todo mundo.",
+     "inicio_s": 3.4,
+     "fim_s": 6.4,
+     "intencao": "ficar na parte engraçada",
+     "subtexto": "essa eu posso contar",
+     "voz": "ri pelo nariz antes de 'cortou'"
+    }
+   ],
+   "animacao": [
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 0,
+     "fim_q": 62,
+     "cadencia": 3,
+     "descricao": "Fala enquanto esfrega a unha; cabeça baixa",
+     "mao": "dir",
+     "objeto": null
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 62,
+     "fim_q": 150,
+     "cadencia": 3,
+     "descricao": "Escuta: pisca uma vez no 'pé'; a mão para"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 150,
+     "fim_q": 192,
+     "cadencia": 0,
+     "descricao": "Parada, esperando mais"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 76,
+     "fim_q": 154,
+     "cadencia": 3,
+     "descricao": "Ombro sobe com a risada; coque atrasa 3 quadros"
+    }
+   ],
+   "arte": {
+    "luz": "Sol lateral no rosto de Dora",
+    "cor": "Laranja; vermelho-telha na mão dela",
+    "fundo": "Janela com cortina branca comum, nada azul",
+    "efeitos": "nenhum"
+   },
+   "som": {
+    "ambiente": "Zumbido; pardais",
+    "foley": [
+     {
+      "t": 0.7,
+      "som": "Unha no brim do avental"
+     },
+     {
+      "t": 3.3,
+      "som": "Riso curto pelo nariz"
+     }
+    ],
+    "musica": "SILENCIO",
+    "observacao": "Música não entra"
+   },
+   "misterio": [],
+   "mudancas_estado": [],
+   "transicao": "corte seco"
+  },
+  {
+   "id": "P08",
+   "duracao_s": 5,
+   "quadro": {
+    "enquadramento": "primeiro plano",
+    "angulo": "altura dos olhos",
+    "lente": "longa, fundo comprimido",
+    "movimento": "fixa",
+    "composicao": "Celeste no terço direito, porta escura atrás",
+    "direcao_tela": {
+     "PER-CELESTE": "E"
+    }
+   },
+   "personagens": [
+    "PER-CELESTE"
+   ],
+   "acao": "O olhar de Celeste desce até o copo de água. Está azul. O sorriso fica onde estava.",
+   "atuacao": [
+    {
+     "quem": "PER-CELESTE",
+     "expressao_de": "ZOMBETEIRA",
+     "expressao_para": "PORTA_FECHADA",
+     "gatilho": "vê a água azul",
+     "corpo": "O sorriso não se desfaz; o café para de balançar; engole uma vez",
+     "olhar": "da neta para o copo, e de volta, tarde"
+    }
+   ],
+   "dialogo": [],
+   "animacao": [
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 0,
+     "fim_q": 30,
+     "cadencia": 3,
+     "descricao": "Fim da risada; ombros descem"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 30,
+     "fim_q": 40,
+     "cadencia": 2,
+     "descricao": "Olhos descem antes da cabeça, que não desce"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 40,
+     "fim_q": 100,
+     "cadencia": 0,
+     "descricao": "Parada; vapor do café é a única coisa viva"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 100,
+     "fim_q": 120,
+     "cadencia": 3,
+     "descricao": "Engole; olhos voltam"
+    }
+   ],
+   "arte": {
+    "luz": "Contraluz: metade do rosto na sombra",
+    "cor": "Mostarda e sombra marrom",
+    "fundo": "Batente da porta",
+    "efeitos": "Vapor sobe reto quando ela para"
+   },
+   "som": {
+    "ambiente": "Zumbido; o rádio da vizinha some",
+    "foley": [
+     {
+      "t": 1.7,
+      "som": "A colher para de bater na xícara"
+     }
+    ],
+    "musica": "SILENCIO",
+    "observacao": "Ponto de escuta passa para Celeste"
+   },
+   "misterio": [],
+   "mudancas_estado": [],
+   "transicao": "corte seco"
+  },
+  {
+   "id": "P09",
+   "duracao_s": 8,
+   "quadro": {
+    "enquadramento": "conjunto",
+    "angulo": "altura dos olhos",
+    "lente": "normal",
+    "movimento": "fixa",
+    "composicao": "As duas de perfil, mesa entre elas, foto no centro geométrico",
+    "direcao_tela": {
+     "PER-DORA": "D",
+     "PER-CELESTE": "E"
+    }
+   },
+   "personagens": [
+    "PER-DORA",
+    "PER-CELESTE"
+   ],
+   "acao": "Celeste se aproxima até a mesa. Nenhuma das duas olha para a foto.",
+   "atuacao": [
+    {
+     "quem": "PER-DORA",
+     "expressao_de": "CALCULO",
+     "expressao_para": "CALCULO",
+     "gatilho": "a avó se aproximou",
+     "corpo": "Mão esquerda pousa na borda da foto, como quem segura a página",
+     "olhar": "no rosto da avó, enfim"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "expressao_de": "PORTA_FECHADA",
+     "expressao_para": "DOCE_DEMAIS",
+     "gatilho": "a conta",
+     "corpo": "Tomba a cabeça; ajeita com a mão esquerda a fita do avental da neta",
+     "olhar": "na fita"
+    }
+   ],
+   "dialogo": [
+    {
+     "quem": "PER-DORA",
+     "fala": "Atrás tá escrito que são cinco.",
+     "inicio_s": 1.4,
+     "fim_s": 3.6,
+     "intencao": "dar a ela a chance de contar",
+     "subtexto": "me diz que eu errei",
+     "voz": "sem ponto de interrogação; 'cinco' mais baixo"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "fala": "E eu não sei contar os meus?",
+     "inicio_s": 4.9,
+     "fim_s": 7.7,
+     "intencao": "encerrar com carinho",
+     "subtexto": "eu conto todo dia",
+     "voz": "doce, lenta; 'meus' quase sem ar"
+    }
+   ],
+   "animacao": [
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 0,
+     "fim_q": 44,
+     "cadencia": 2,
+     "descricao": "Dois passos; para antes de encostar na mesa"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 80,
+     "fim_q": 120,
+     "cadencia": 3,
+     "descricao": "Mão esquerda ajeita a fita: alisa, aperta, alisa",
+     "mao": "esq",
+     "objeto": null
+    },
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 120,
+     "fim_q": 192,
+     "cadencia": 3,
+     "descricao": "Fala com a cabeça tombada; a mão demora no nó"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 0,
+     "fim_q": 34,
+     "cadencia": 0,
+     "descricao": "Imóvel"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 34,
+     "fim_q": 90,
+     "cadencia": 3,
+     "descricao": "Fala; mão esquerda desliza até a borda da foto",
+     "mao": "esq",
+     "objeto": null
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 90,
+     "fim_q": 192,
+     "cadencia": 4,
+     "descricao": "Respiração presa, curta"
+    }
+   ],
+   "arte": {
+    "luz": "Sol já toca só o alto da parede; a lupa domina",
+    "cor": "Mostarda e telha se encostam na fita",
+    "fundo": "Calendário entre as duas",
+    "efeitos": "Poeira parada"
+   },
+   "som": {
+    "ambiente": "Zumbido, sozinho",
+    "foley": [
+     {
+      "t": 0.3,
+      "som": "Chinelo, dois passos"
+     },
+     {
+      "t": 3.9,
+      "som": "Pano do avental alisado"
+     }
+    ],
+    "musica": "SILENCIO",
+    "observacao": "Silêncio de 1,3 s entre as falas é a resposta"
+   },
+   "misterio": [
+    {
+     "id": "PISTA-02",
+     "acao": "plantar"
+    }
+   ],
+   "mudancas_estado": [],
+   "transicao": "corte seco"
+  },
+  {
+   "id": "P10",
+   "duracao_s": 5,
+   "quadro": {
+    "enquadramento": "detalhe",
+    "angulo": "de cima",
+    "lente": "longa, sem perspectiva",
+    "movimento": "fixa",
+    "composicao": "Mesma composição do P01: foto no círculo da lupa; os dedos da mão esquerda de Dora na borda de baixo",
+    "direcao_tela": {
+     "PER-DORA": "D",
+     "PER-CELESTE": "E"
+    }
+   },
+   "personagens": [
+    "PER-DORA",
+    "PER-CELESTE"
+   ],
+   "acao": "A xícara entra no círculo e pousa sobre a foto. Exatamente em cima da orelha.",
+   "atuacao": [
+    {
+     "quem": "PER-DORA",
+     "expressao_de": "CALCULO",
+     "expressao_para": "CALCULO",
+     "gatilho": "a xícara entra no círculo",
+     "corpo": "Os dedos na borda da foto apertam e não saem",
+     "olhar": "na xícara, fora de quadro"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "expressao_de": "DOCE_DEMAIS",
+     "expressao_para": "DOCE_DEMAIS",
+     "gatilho": "decisão",
+     "corpo": "A mão direita não treme; solta a asa dedo por dedo",
+     "olhar": "na neta, fora de quadro"
+    }
+   ],
+   "dialogo": [],
+   "animacao": [
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 0,
+     "fim_q": 40,
+     "cadencia": 2,
+     "descricao": "Xícara desce reta, sem hesitar, e freia nos últimos 6 quadros",
+     "mao": "dir",
+     "objeto": "OBJ-XICARA"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 40,
+     "fim_q": 52,
+     "cadencia": 2,
+     "descricao": "Pontas dos dedos embranquecem na borda da foto",
+     "mao": "esq",
+     "objeto": null
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 52,
+     "fim_q": 120,
+     "cadencia": 0,
+     "descricao": "Dedos parados"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 40,
+     "fim_q": 48,
+     "cadencia": 1,
+     "descricao": "Contato; café sobe na borda e transborda um fio"
+    },
+    {
+     "quem": "PER-CELESTE",
+     "inicio_q": 48,
+     "fim_q": 84,
+     "cadencia": 3,
+     "descricao": "Dedos soltam um por um; mão sai pela direita"
+    },
+    {
+     "quem": "OBJ-XICARA",
+     "inicio_q": 84,
+     "fim_q": 120,
+     "cadencia": 4,
+     "descricao": "Fio de café corre pelo lado e abre um anel marrom no papel"
+    }
+   ],
+   "arte": {
+    "luz": "Branco da lupa; a xícara faz sombra redonda",
+    "cor": "Marrom do café engole o azul",
+    "fundo": "Mesa",
+    "efeitos": "Anel de café se espalha pela fibra"
+   },
+   "som": {
+    "ambiente": "Zumbido",
+    "foley": [
+     {
+      "t": 1.7,
+      "som": "Ágata em papel sobre madeira: baque surdo, próximo"
+     },
+     {
+      "t": 3.6,
+      "som": "Líquido fino escorrendo"
+     }
+    ],
+    "musica": "SILENCIO",
+    "observacao": "O baque é o som mais alto da cena"
+   },
+   "misterio": [
+    {
+     "id": "PISTA-04",
+     "acao": "plantar"
+    }
+   ],
+   "mudancas_estado": [
+    {
+     "alvo": "PER-CELESTE",
+     "campo": "mao_dir",
+     "de": "OBJ-XICARA",
+     "para": null,
+     "motivo": "pousou a xícara"
+    },
+    {
+     "alvo": "OBJ-XICARA",
+     "campo": "lugar",
+     "de": "mão de Celeste",
+     "para": "sobre a foto",
+     "motivo": "pousada de propósito"
+    },
+    {
+     "alvo": "OBJ-FOTO",
+     "campo": "condicao",
+     "de": "orelha e ombro da sexta pessoa expostos",
+     "para": "anel de café sobre a sexta pessoa",
+     "motivo": "xícara de Celeste"
+    }
+   ],
+   "transicao": "corte seco"
+  },
+  {
+   "id": "P11",
+   "duracao_s": 5,
+   "quadro": {
+    "enquadramento": "primeiro plano",
+    "angulo": "levemente alto",
+    "lente": "normal",
+    "movimento": "fixa",
+    "composicao": "Dora no terço esquerdo, o vapor da xícara sobe na frente do rosto",
+    "direcao_tela": {
+     "PER-DORA": "D"
+    }
+   },
+   "personagens": [
+    "PER-DORA"
+   ],
+   "acao": "Dora olha para a xícara. Não a tira. A voz da avó vem de cima.",
+   "atuacao": [
+    {
+     "quem": "PER-DORA",
+     "expressao_de": "CALCULO",
+     "expressao_para": "GOLPE_SECO",
+     "gatilho": "entende que foi de propósito",
+     "corpo": "Queixo recua; a mão esquerda continua na borda da foto",
+     "olhar": "na xícara; não sobe para a avó"
+    }
+   ],
+   "dialogo": [
+    {
+     "quem": "PER-CELESTE",
+     "fala": "Bebe enquanto tá quente.",
+     "inicio_s": 1.6,
+     "fim_s": 3.2,
+     "intencao": "mandar parar",
+     "subtexto": "deixa ele quieto",
+     "voz": "de costas para nós, já saindo; normal, e por isso pior",
+     "fora_de_quadro": true
+    }
+   ],
+   "animacao": [
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 0,
+     "fim_q": 12,
+     "cadencia": 2,
+     "descricao": "Recuo do queixo"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 12,
+     "fim_q": 120,
+     "cadencia": 0,
+     "descricao": "Parada; só o vapor corta o rosto"
+    },
+    {
+     "quem": "FUNDO",
+     "inicio_q": 0,
+     "fim_q": 120,
+     "cadencia": 3,
+     "descricao": "Vapor sobe e se dobra com a respiração dela no quadro 80"
+    }
+   ],
+   "arte": {
+    "luz": "Lupa de baixo; sol já saiu da mesa",
+    "cor": "Pele perde o laranja",
+    "fundo": "Escuro",
+    "efeitos": "Vapor"
+   },
+   "som": {
+    "ambiente": "Zumbido",
+    "foley": [
+     {
+      "t": 3.6,
+      "som": "Chinelos se afastam"
+     },
+     {
+      "t": 4.6,
+      "som": "Dobradiça"
+     }
+    ],
+    "musica": "SILENCIO",
+    "observacao": "A mesma dobradiça da entrada"
+   },
+   "misterio": [],
+   "mudancas_estado": [
+    {
+     "alvo": "PER-CELESTE",
+     "campo": "lugar",
+     "de": "ateliê",
+     "para": "cozinha",
+     "motivo": "saiu depois de falar"
+    }
+   ],
+   "transicao": "corte seco"
+  },
+  {
+   "id": "P12",
+   "duracao_s": 7,
+   "quadro": {
+    "enquadramento": "geral",
+    "angulo": "alto",
+    "lente": "aberta",
+    "movimento": "fixa",
+    "composicao": "Dora pequena no único círculo aceso; o ateliê inteiro no escuro em volta; prateleira em cima",
+    "direcao_tela": {
+     "PER-DORA": "D"
+    }
+   },
+   "personagens": [
+    "PER-DORA"
+   ],
+   "acao": "Sozinha, Dora ergue a xícara com a mão esquerda. Passa o polegar no papel. Olha o polegar. Depois, devagar, a prateleira.",
+   "atuacao": [
+    {
+     "quem": "PER-DORA",
+     "expressao_de": "GOLPE_SECO",
+     "expressao_para": "CALCULO",
+     "gatilho": "a tinta não devia estar mole",
+     "corpo": "A coluna se endireita pela primeira vez na cena",
+     "olhar": "foto, polegar, prateleira"
+    }
+   ],
+   "dialogo": [],
+   "animacao": [
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 0,
+     "fim_q": 24,
+     "cadencia": 0,
+     "descricao": "Imóvel, ouvindo a porta"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 24,
+     "fim_q": 60,
+     "cadencia": 2,
+     "descricao": "Mão esquerda ergue a xícara; anel escuro fica",
+     "mao": "esq",
+     "objeto": null
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 60,
+     "fim_q": 92,
+     "cadencia": 3,
+     "descricao": "Polegar direito esfrega o papel uma vez",
+     "mao": "dir",
+     "objeto": null
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 92,
+     "fim_q": 130,
+     "cadencia": 0,
+     "descricao": "Olha o polegar"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 130,
+     "fim_q": 168,
+     "cadencia": 2,
+     "descricao": "Cabeça sobe até a prateleira; olhos chegam 6 quadros antes"
+    }
+   ],
+   "arte": {
+    "luz": "Só a lupa; janela azul-acinzentada",
+    "cor": "Ateliê em marrom frio",
+    "fundo": "Todos os potes em silhueta",
+    "efeitos": "nenhum"
+   },
+   "som": {
+    "ambiente": "Zumbido; pardais calaram",
+    "foley": [
+     {
+      "t": 1.4,
+      "som": "Xícara descola do papel, estalo úmido"
+     },
+     {
+      "t": 2.8,
+      "som": "Polegar no papel"
+     }
+    ],
+    "musica": "SILENCIO",
+    "observacao": "Rádio da vizinha não volta"
+   },
+   "misterio": [],
+   "mudancas_estado": [
+    {
+     "alvo": "PER-DORA",
+     "campo": "mao_esq",
+     "de": null,
+     "para": "OBJ-XICARA",
+     "motivo": "ergueu a xícara"
+    },
+    {
+     "alvo": "OBJ-XICARA",
+     "campo": "lugar",
+     "de": "sobre a foto",
+     "para": "mão de Dora",
+     "motivo": "erguida"
+    },
+    {
+     "alvo": "PER-DORA",
+     "campo": "marcas",
+     "de": "tinta seca nas unhas da mão direita",
+     "para": "tinta azul fresca no polegar direito",
+     "motivo": "esfregou a tinta mole"
+    }
+   ],
+   "transicao": "corte seco"
+  },
+  {
+   "id": "P13",
+   "duracao_s": 4,
+   "quadro": {
+    "enquadramento": "detalhe",
+    "angulo": "altura da prateleira",
+    "lente": "longa",
+    "movimento": "fixa",
+    "composicao": "Pote azul no centro, borda brilhando; atrás, fora de foco, Dora de frente",
+    "direcao_tela": {
+     "PER-DORA": "C"
+    }
+   },
+   "personagens": [
+    "PER-DORA"
+   ],
+   "acao": "O pote azul. A borda ainda está úmida. Atrás dele, Dora ergue o polegar: o mesmo azul.",
+   "atuacao": [
+    {
+     "quem": "PER-DORA",
+     "expressao_de": "CALCULO",
+     "expressao_para": "CALCULO",
+     "gatilho": "junta as duas coisas",
+     "corpo": "Desfocada; só o polegar entra em foco, azul",
+     "olhar": "do polegar para o pote"
+    }
+   ],
+   "dialogo": [],
+   "animacao": [
+    {
+     "quem": "CAMERA",
+     "inicio_q": 0,
+     "fim_q": 96,
+     "cadencia": 1,
+     "descricao": "Mudança de foco do pote para o polegar entre os quadros 40 e 56"
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 10,
+     "fim_q": 36,
+     "cadencia": 2,
+     "descricao": "Mão direita sobe e para ao lado do pote",
+     "mao": "dir",
+     "objeto": null
+    },
+    {
+     "quem": "PER-DORA",
+     "inicio_q": 36,
+     "fim_q": 96,
+     "cadencia": 0,
+     "descricao": "Parada"
+    },
+    {
+     "quem": "OBJ-POTE",
+     "inicio_q": 60,
+     "fim_q": 96,
+     "cadencia": 4,
+     "descricao": "Uma gota desce pelo vidro e para"
+    }
+   ],
+   "arte": {
+    "luz": "Reflexo da lupa na tinta úmida",
+    "cor": "Dois azuis iguais, únicos na tela",
+    "fundo": "Prateleira, espaço vazio ao lado do pote",
+    "efeitos": "Brilho na borda"
+   },
+   "som": {
+    "ambiente": "Zumbido corta no último quadro",
+    "foley": [
+     {
+      "t": 2.4,
+      "som": "Gota no vidro, quase nada"
+     }
+    ],
+    "musica": "SILENCIO",
+    "observacao": "Preto em silêncio total"
+   },
+   "misterio": [
+    {
+     "id": "PISTA-01",
+     "acao": "pagar"
+    },
+    {
+     "id": "PISTA-03",
+     "acao": "pagar"
+    }
+   ],
+   "mudancas_estado": [],
+   "transicao": "corte para preto"
+  }
+ ],
+ "estado_final": {
+  "PER-DORA": {
+   "figurino": "F1",
+   "mao_dir": null,
+   "mao_esq": "OBJ-XICARA",
+   "marcas": "tinta azul fresca no polegar direito"
+  },
+  "PER-CELESTE": {
+   "figurino": "F1",
+   "mao_dir": null,
+   "mao_esq": null,
+   "lugar": "cozinha"
+  },
+  "OBJ-FOTO": {
+   "lugar": "mesa",
+   "condicao": "anel de café sobre a sexta pessoa"
+  },
+  "OBJ-COTONETE": {
+   "condicao": "azul",
+   "lugar": "dentro do copo"
+  },
+  "OBJ-COPO": {
+   "condicao": "água azul",
+   "lugar": "mesa"
+  },
+  "OBJ-XICARA": {
+   "condicao": "cheia",
+   "lugar": "mão de Dora"
+  },
+  "OBJ-POTE": {
+   "lugar": "prateleira",
+   "condicao": "borda úmida"
+  }
+ }
+}

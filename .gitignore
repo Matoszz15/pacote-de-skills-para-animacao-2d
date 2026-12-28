@@ -1,0 +1,10 @@
+# Gerados por _base/montar.sh
+pacotes/
+*.skill
+*.zip
+
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store

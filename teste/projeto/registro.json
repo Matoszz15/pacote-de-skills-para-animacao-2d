@@ -1,0 +1,23 @@
+{
+ "titulo": "A Sexta Pessoa", "fps": 24,
+ "personagens": {
+  "PER-DORA": {"nome": "Dora", "figurinos": ["F1"], "expressoes": ["CONCENTRADA", "INTRIGADA", "CALCULO", "GOLPE_SECO"]},
+  "PER-CELESTE": {"nome": "Celeste", "figurinos": ["F1"], "expressoes": ["ZOMBETEIRA", "PORTA_FECHADA", "DOCE_DEMAIS"]}
+ },
+ "locais": {"LOC-ATELIE": {"nome": "Ateliê de restauração", "luzes": ["L1", "L2"]}},
+ "objetos": {
+  "OBJ-FOTO": {"nome": "Foto de família, 1988", "unico": true},
+  "OBJ-COTONETE": {"nome": "Cotonete de limpeza", "unico": true},
+  "OBJ-XICARA": {"nome": "Xícara de ágata lascada", "unico": true},
+  "OBJ-COPO": {"nome": "Copo de água", "unico": true},
+  "OBJ-POTE": {"nome": "Pote de guache azul", "unico": true}
+ },
+ "pistas": {
+  "PISTA-01": {"tipo": "pista", "resumo": "Tinta sai com água", "plantar": "EP01_C04_P03", "pagar": "EP01_C04_P13"},
+  "PISTA-02": {"tipo": "pista", "resumo": "Sei contar os meus", "plantar": "EP01_C04_P09", "pagar": "EP02_C05_P06"},
+  "PISTA-03": {"tipo": "pista", "resumo": "Pote com borda úmida", "plantar": "EP01_C04_P06", "pagar": "EP01_C04_P13"},
+  "PISTA-04": {"tipo": "pista", "resumo": "Xícara cobre o rosto", "plantar": "EP01_C04_P10", "pagar": "EP02_C05_P06"},
+  "PISTA-05": {"tipo": "pista", "resumo": "Dia circulado no calendário, seis dias atrás", "plantar": "EP01_C04_P02", "pagar": "EP02_C01_P04"}
+ },
+ "temas": {"MUS-01": "Raul"}
+}
