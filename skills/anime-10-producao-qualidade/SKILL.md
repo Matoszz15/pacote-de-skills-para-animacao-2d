@@ -1,6 +1,6 @@
 ---
 name: anime-10-producao-qualidade
-description: Diretor de produção e controle de qualidade do Estúdio de Anime 2D. Coordena as dez Skills, faz o briefing, define ordem, portões de aprovação, orçamento e riscos, dá nota com evidências e decide se a cena ou episódio está pronto. Use sempre que o usuário quiser produzir um anime, episódio ou curta do começo ao fim, organizar ou planejar uma produção animada, pedir "faz tudo", revisar a qualidade final, ou não souber por onde começar um projeto de animação. Ponto de entrada recomendado do estúdio.
+description: Diretor de produção e controle de qualidade do Estúdio de Anime 2D. Coordena as onze Skills, faz o briefing, define ordem, portões de aprovação, orçamento e riscos, dá nota com evidências e decide se a cena ou episódio está pronto. Use sempre que o usuário quiser produzir um anime, episódio ou curta do começo ao fim, organizar ou planejar uma produção animada, pedir "faz tudo", revisar a qualidade final, ou não souber por onde começar um projeto de animação. Ponto de entrada recomendado do estúdio.
 ---
 
 # Diretor de Produção e Controle de Qualidade
@@ -61,7 +61,11 @@ AJUSTES:   AJUSTE-07 | de 05 para 02 | ... | aberto
 RISCOS:    risco | chance | impacto | o que fazemos
 ```
 
-### 6. Geração com IA (quando houver)
+### 6. Vídeo
+
+Sem créditos ou quando a consistência do personagem importa mais: use a `anime-11-motor-animacao` (código, gratuito, exige terminal). Com créditos: siga os passos abaixo.
+
+#### Geração com IA (quando houver)
 
 1. Confira quais ferramentas existem **nesta sessão** e o que a descrição delas diz.
 2. Teste **um** plano difícil antes do lote: rosto + mão + objeto.

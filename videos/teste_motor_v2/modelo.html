@@ -1,0 +1,10 @@
+<!doctype html><meta charset=utf-8><body style="margin:0"><canvas id=c></canvas><script src=../../skills/anime-11-motor-animacao/scripts/motor.js></script><script src=../../skills/anime-11-motor-animacao/scripts/dora.js></script><script>
+// folha de modelo: ângulos, expressões e mãos, para conferir a identidade antes de animar
+const c=document.getElementById('c');c.width=1920;c.height=1620;const g=c.getContext('2d');M.usar(g);
+function folha(){g.setTransform(1.5,0,0,1.5,0,0);g.fillStyle='#b98f72';g.fillRect(0,0,1280,1080);
+const um=(x,y,s,e)=>{const P={...Dora.NEUTRA,...e},F=Dora.novaFisica();for(let i=0;i<150;i++)Dora.anda(F,P,1/96,[0,0]);g.save();g.translate(x,y);g.scale(s,s);const f=Dora.guarda(F);Dora.corpo(P,f);Dora.bracos(P,f);g.restore()};
+const b=(f)=>M.FORMA[f],A=M.MAO;
+um(150,350,.82,{yaw:-1,mD:[-88,30],mE:[88,30]});um(410,350,.82,{yaw:0,mD:[-96,30],mE:[96,30]});um(670,350,.82,{yaw:.5,sorri:.5,mD:[-60,-90],angD:-70,roloD:180,maoD:A.aberta,mE:[96,20]});um(930,350,.82,{yaw:1,pitch:.2,agacha:.7,lid:.6,oy:.6,lingua:1,mD:[20,-20],maoD:A.pinca,angD:20,roloD:30,mE:[110,10],maoE:A.apoio});um(1170,350,.82,{yaw:.3,pitch:-.6,roll:-8,boca:b('A'),sobe:.8,mE:[100,-150],maoE:A.explica,angE:-60,roloE:160});
+[['X',{}],['A',{sobe:.3}],['O',{sobe:1,lid:1.2}],['E',{sorri:1,olhoRiso:.6}],['I',{brava:.9,lid:.8}],['U',{aflita:1}]].forEach(([f,e],i)=>{g.save();g.beginPath();g.rect(i*213,360,212,240);g.clip();um(106+i*213,980,1.32,{yaw:[.9,.4,0,-.5,.8,-1][i],boca:b(f),...e});g.restore()});
+Object.keys(A).forEach((k,i)=>[0,60,180].forEach((r,j)=>{g.save();g.translate(50+i*180,665+j*150);g.scale(1.45,1.45);M.mao(A[k],{rolo:r});g.restore();if(!j){g.fillStyle='#000';g.font='16px sans-serif';g.fillText(k,60+i*180,615)}}))}
+folha()</script>

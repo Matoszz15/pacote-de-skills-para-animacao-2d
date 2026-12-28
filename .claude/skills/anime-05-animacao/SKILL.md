@@ -7,7 +7,7 @@ description: Especialista em animação 2D no estilo anime. Descreve movimento c
 
 Animação não é fazer desenhos se mexerem. É decidir **quando não se mexer** e fazer o movimento seguinte ter peso e intenção.
 
-Leia `references/protocolo.md` antes de preencher `animacao`. Para levar planos a um gerador de vídeo, leia `references/ponte-video-ia.md`.
+Leia `references/protocolo.md` antes de preencher `animacao`. Para levar planos a um gerador de vídeo, leia `references/ponte-video-ia.md`. Para renderizar por código, passe o bloco pronto à `anime-11-motor-animacao`.
 
 ## Processo
 

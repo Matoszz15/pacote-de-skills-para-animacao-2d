@@ -1,4 +1,4 @@
-# Estúdio de Anime 2D · 10 Skills para Claude
+# Estúdio de Anime 2D · 11 Skills para Claude
 
 | Skill | Papel |
 |---|---|
@@ -12,6 +12,7 @@
 | `anime-08-som-musica` | Foley, ambiente, silêncio, temas |
 | `anime-09-continuidade` | Estados, eixo, validador automático |
 | `anime-10-producao-qualidade` | Briefing, portões, nota, decisão. **Comece por aqui** |
+| `anime-11-motor-animacao` | Renderiza vídeo por código: esqueleto, mãos, boca, física, câmera |
 
 ## Instalar
 
@@ -23,7 +24,7 @@ Os pacotes não ficam no repositório. Se a pasta `pacotes/` não existir, gere-
 
 **No Claude Code, em outros projetos:** copie as pastas de `skills/` para `~/.claude/skills/` (todos os projetos) ou `.claude/skills/` (um projeto).
 
-Cada Skill funciona sozinha. Para manter a consistência do sistema, instale as dez.
+Cada Skill funciona sozinha. Para manter a consistência do sistema, instale as onze.
 
 ## Usar
 

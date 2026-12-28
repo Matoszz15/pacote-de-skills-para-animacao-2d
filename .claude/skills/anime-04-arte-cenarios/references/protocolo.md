@@ -1,6 +1,6 @@
 # Protocolo do Estúdio
 
-Este arquivo é idêntico nas 10 Skills. É ele que permite que uma Skill continue o trabalho da outra sem perder nada.
+Este arquivo é idêntico nas 11 Skills. É ele que permite que uma Skill continue o trabalho da outra sem perder nada.
 
 **Índice:** 1. Equipe e ordem · 2. Arquivos · 3. IDs · 4. Registro · 5. Ficha de cena · 6. Regras de cada campo · 7. Passagem de bastão · 8. O que as ferramentas fazem de verdade
 
@@ -20,6 +20,7 @@ Este arquivo é idêntico nas 10 Skills. É ele que permite que uma Skill contin
 | 08 | anime-08-som-musica | temas MUS, bloco `som` |
 | 09 | anime-09-continuidade | estados (`estado_inicial`, `mudancas_estado`, `estado_final`) e relatório |
 | 10 | anime-10-producao-qualidade | briefing, portões, notas, decisão final |
+| 11 | anime-11-motor-animacao | código da cena, modelo animado do personagem, MP4 (não altera a ficha; pede AJUSTE) |
 
 Ordem padrão, com quatro portões de aprovação:
 
