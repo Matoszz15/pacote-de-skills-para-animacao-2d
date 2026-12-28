@@ -8,3 +8,6 @@ __pycache__/
 .env
 .env.*
 .DS_Store
+
+# A série tem segredos, o repositório é público e o público vota: a série não sobe
+series/
